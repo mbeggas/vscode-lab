@@ -3,4 +3,4 @@
 - [Lab 02: Building Java Applications Using Gradle](docs/gradle-lan.md)
 - [Lab 03: Refactoring Java code using VS Code](docs/refactoring-lab.md)
 
-- Lab 03 solution: Haithem Bekkari - Group 2
+- Lab 03 solution: yahia hassan - Group 2
