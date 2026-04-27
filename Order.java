@@ -12,3 +12,5 @@ class Order {
         return items;
     }
 }
+
+public double getTotalAmount() { return 100; } // مؤقت
