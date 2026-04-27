@@ -34,7 +34,7 @@ public class OrderProcessor {
         }
     }
 
-            public void processOrder(Order order) {
+    public void processOrder(Order order) {
         validateOrder(order);
         System.out.println("Processing order for customer: " + order.getCustomer().getName());
         validatePayment(order.getPayment());
@@ -66,11 +66,7 @@ public class OrderProcessor {
         }
     }
 
-        public double calculateTotal(Order order) {
-        double total = 0;
-        for (Item item : order.getItems()) {
-            total += item.getPrice() * item.getQuantity();
-        }
-        return total;
+    public double calculateTotal(Order order) {
+        return OrderUtils.calculateTotal(order);
     }
 }
