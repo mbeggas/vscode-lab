@@ -9,3 +9,4 @@ public class Calculator {
         System.out.println("Result: " + result);
     }
 }
+// Refactored: renamed variables and methods
