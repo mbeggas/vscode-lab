@@ -1,8 +1,6 @@
-class Dog {
-    public void eat() { System.out.println("Dog is eating"); }
-    public void sleep() { System.out.println("Dog is sleeping"); }
+abstract class Animal {
+    public void eat() { System.out.println(getClass().getSimpleName() + " is eating"); }
+    public void sleep() { System.out.println(getClass().getSimpleName() + " is sleeping"); }
 }
-class Cat {
-    public void eat() { System.out.println("Cat is eating"); }
-    public void sleep() { System.out.println("Cat is sleeping"); }
-}
+class Dog extends Animal {}
+class Cat extends Animal {}
