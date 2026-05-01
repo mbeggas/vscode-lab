@@ -1,25 +1,43 @@
 package org.example;
 
 public class OrderProcessor {
+
     public void printOrderSummary(Order order) {
-        // Calculate total price
-        double totalPrice = 0;
+        double totalPrice = calculateTotal(order);
+        totalPrice = applyDiscount(order, totalPrice);
+
+        printHeader(order);
+        printItems(order);
+        printTotal(totalPrice);
+    }
+
+    private double calculateTotal(Order order) {
+        double total = 0;
         for (Item item : order.getItems()) {
-            totalPrice += item.getPrice() * item.getQuantity();
+            total += item.getPrice() * item.getQuantity();
         }
+        return total;
+    }
 
-        // Apply discount
+    private double applyDiscount(Order order, double total) {
         if (order.getCustomer().isMember()) {
-            totalPrice *= 0.9; // 10% discount for members
+            return total * 0.9;
         }
+        return total;
+    }
 
-        // Print summary
+    private void printHeader(Order order) {
         System.out.println("Order Summary:");
         System.out.println("Customer: " + order.getCustomer().getName());
-        System.out.println("Items:");
+    }
+
+    private void printItems(Order order) {
         for (Item item : order.getItems()) {
-            System.out.println("  - " + item.getName() + ": " + item.getQuantity() + " x $" + item.getPrice() + " = $" + (item.getQuantity() * item.getPrice()));
+            System.out.println("  - " + item.getName());
         }
-        System.out.printf("Total Price: $%.2f%n", totalPrice);
+    }
+
+    private void printTotal(double total) {
+        System.out.printf("Total Price: $%.2f%n", total);
     }
 }

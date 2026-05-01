@@ -1,8 +1,15 @@
 package org.example;
 
-class Order {
+import java.util.List;
+
+public class Order {
     private Customer customer;
     private List<Item> items;
+
+    public Order(Customer customer, List<Item> items) {
+        this.customer = customer;
+        this.items = items;
+    }
 
     public Customer getCustomer() {
         return customer;
@@ -10,36 +17,5 @@ class Order {
 
     public List<Item> getItems() {
         return items;
-    }
-}
-
-class Customer {
-    private String name;
-    private boolean isMember;
-
-    public String getName() {
-        return name;
-    }
-
-    public boolean isMember() {
-        return isMember;
-    }
-}
-
-class Item {
-    private String name;
-    private double price;
-    private int quantity;
-
-    public String getName() {
-        return name;
-    }
-
-    public double getPrice() {
-        return price;
-    }
-
-    public int getQuantity() {
-        return quantity;
     }
 }
