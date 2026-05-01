@@ -27,4 +27,10 @@ public class OrderProcessor {
     double applyDiscount(double totalPrice) {
         return totalPrice * 0.9;
     }
+
+    void printItems(Order order) {
+        for (Item item : order.getItems()) {
+            System.out.println("  - " + item.getName() + ": " + item.getQuantity() + " x $" + item.getPrice() + " = $" + (item.getQuantity() * item.getPrice()));
+        }
+    }
 }
