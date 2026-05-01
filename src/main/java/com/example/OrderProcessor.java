@@ -1,17 +1,33 @@
 package com.example;
 
 public class OrderProcessor {
+
     public void printOrderSummary(Order order) {
-        double totalPrice = 0;
+
+        double totalPrice = calculateTotalPrice(order);
+        totalPrice = applyDiscount(order, totalPrice);
+
+        printSummary(order, totalPrice);
+    }
+
+    private double calculateTotalPrice(Order order) {
+        double total = 0;
 
         for (Item item : order.getItems()) {
-            totalPrice += item.getPrice() * item.getQuantity();
+            total += item.getPrice() * item.getQuantity();
         }
 
+        return total;
+    }
+
+    private double applyDiscount(Order order, double total) {
         if (order.getCustomer().isMember()) {
-            totalPrice *= 0.9;
+            return total * 0.9;
         }
+        return total;
+    }
 
+    private void printSummary(Order order, double totalPrice) {
         System.out.println("Order Summary:");
         System.out.println("Customer: " + order.getCustomer().getName());
 
