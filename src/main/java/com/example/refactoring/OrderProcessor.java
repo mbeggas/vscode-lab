@@ -2,13 +2,9 @@ package com.example.refactoring;
 
 public class OrderProcessor {
     public void printOrderSummary(Order order) {
-        double totalPrice = 0;
-        for (Item item : order.getItems()) {
-            totalPrice += item.getPrice() * item.getQuantity();
-        }
-
+        double totalPrice = calculateTotalPrice(order);
         if (order.getCustomer().isMember()) {
-            totalPrice *= 0.9;
+            totalPrice = applyDiscount(totalPrice);
         }
 
         System.out.println("Order Summary:");
@@ -18,5 +14,17 @@ public class OrderProcessor {
             System.out.println("  - " + item.getName() + ": " + item.getQuantity() + " x $" + item.getPrice() + " = $" + (item.getQuantity() * item.getPrice()));
         }
         System.out.printf("Total Price: $%.2f%n", totalPrice);
+    }
+
+    double calculateTotalPrice(Order order) {
+        double total = 0;
+        for (Item item : order.getItems()) {
+            total += item.getPrice() * item.getQuantity();
+        }
+        return total;
+    }
+
+    double applyDiscount(double totalPrice) {
+        return totalPrice * 0.9;
     }
 }
