@@ -4,6 +4,7 @@
 package org.example;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 import org.junit.jupiter.api.Test;
 
 public class CalculatorTest {
@@ -20,5 +21,24 @@ public class CalculatorTest {
     public void testMultiplication() {
         assertEquals(50, calculator.multiply(10, 5));
         assertEquals(0, calculator.multiply(0, 5));
+    }
+
+
+    @Test
+    public void testSubtraction() {
+        assertEquals(5, calculator.subtract(10, 5));
+        assertEquals(-10, calculator.subtract(-5, 5));
+    }
+
+    @Test
+    public void testDivision() {
+        assertEquals(2, calculator.divide(10, 5));
+    }
+
+    @Test
+    public void testDivisionByZero() {
+        assertThrows(ArithmeticException.class, () -> {
+            calculator.divide(10, 0);
+        });
     }
 }
