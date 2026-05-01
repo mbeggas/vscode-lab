@@ -1,4 +1,5 @@
 package org.example;
+import org.apache.commons.lang3.StringUtils;
 
 public class Calculator {
     public int add(int a, int b) {
@@ -16,4 +17,10 @@ public class Calculator {
 public int divide(int a, int b) {
     return a / b;
 }
+
+public String reverse(String str) {
+    return StringUtils.reverse(str);
 }
+
+}
+
