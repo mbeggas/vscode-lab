@@ -41,4 +41,10 @@ public class CalculatorTest {
             calculator.divide(10, 0);
         });
     }
+
+    @Test
+    public void testReverseString() {
+        assertEquals("olleh", calculator.reverse("hello"));
+        assertEquals("", calculator.reverse(""));
+    }
 }
