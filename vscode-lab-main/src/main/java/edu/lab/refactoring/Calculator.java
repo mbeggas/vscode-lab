@@ -1,7 +1,7 @@
 public class Calculator {
-    public double calculateSumProductRatio(double num1, double num2) {
-        double sum = num1 + num2;
-        double product = num1 * num2;
+    public double calculateSumProductRatio(double numb1, double numb2) {
+        double sum = numb1 + numb2;
+        double product = numb1 * numb2;
         return sum / product;
     }
 
