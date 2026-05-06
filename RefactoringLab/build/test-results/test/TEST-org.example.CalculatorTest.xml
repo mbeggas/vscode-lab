@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.example.CalculatorTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-05-06T19:56:01" hostname="SENSEI57" time="0.069">
+  <properties/>
+  <testcase name="testSumOverProductWhenBothZero()" classname="org.example.CalculatorTest" time="0.053"/>
+  <testcase name="testSumOverProductWithPositiveNumbers()" classname="org.example.CalculatorTest" time="0.013"/>
+  <testcase name="testSumOverProductWithNegativeNumbers()" classname="org.example.CalculatorTest" time="0.0"/>
+  <testcase name="testSumOverProductWhenProductIsZero()" classname="org.example.CalculatorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

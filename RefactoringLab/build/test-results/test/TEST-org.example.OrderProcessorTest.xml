@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.example.OrderProcessorTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-05-06T19:56:01" hostname="SENSEI57" time="0.023">
+  <properties/>
+  <testcase name="testNonMemberPaysFullPrice()" classname="org.example.OrderProcessorTest" time="0.019"/>
+  <testcase name="testMemberReceivesDiscount()" classname="org.example.OrderProcessorTest" time="0.001"/>
+  <testcase name="testEmptyItemListPrintsZero()" classname="org.example.OrderProcessorTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
