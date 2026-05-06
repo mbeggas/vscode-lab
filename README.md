@@ -1,4 +1,22 @@
-## Related Labs
-- [Lab 01: Python Development with VS Code](docs/lab01-python-test.md)
-- [Lab 02: Building Java Applications Using Gradle](docs/gradle-lan.md)
-- [Lab 03: Refactoring Java code using VS Code](docs/refactoring-lab.md)
+# Refactoring Lab
+
+This project demonstrates Java refactoring examples with Gradle and JUnit.
+
+## Project structure
+
+- `src/main/java/org/example` – example source code
+- `src/test/java/org/example` – unit tests
+
+## How to run
+
+If you have Gradle installed:
+
+```bash
+gradle test
+```
+
+If you use the Gradle wrapper, run from the project root instead:
+
+```bash
+./gradlew test
+```
