@@ -1,9 +1,9 @@
 package com.refactoring;
 
 public class Item {
-    private String name;
-    private double price;
-    private int quantity;
+    String name;
+    double price;
+    int quantity;
 
     public String getName() {
         return name;

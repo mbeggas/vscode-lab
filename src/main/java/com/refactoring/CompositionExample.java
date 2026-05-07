@@ -11,10 +11,10 @@ class CalculationService {
     }
 }
 
-class OrderCalculator {
+class OrderCalc {
     private final CalculationService calculationService;
 
-    public OrderCalculator(CalculationService calculationService) {
+    public OrderCalc(CalculationService calculationService) {
         this.calculationService = calculationService;
     }
 
@@ -27,10 +27,10 @@ class OrderCalculator {
     }
 }
 
-class DiscountCalculator {
+class DiscountCalc {
     private final CalculationService calculationService;
 
-    public DiscountCalculator(CalculationService calculationService) {
+    public DiscountCalc(CalculationService calculationService) {
         this.calculationService = calculationService;
     }
 
