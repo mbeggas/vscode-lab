@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Refactoring Examples
 
 This project contains 8 practical examples of refactoring techniques in Java, demonstrating how to improve code quality while maintaining functionality.
@@ -137,3 +138,9 @@ Each refactoring technique has two commits:
 ## License
 
 This is an educational project for learning refactoring techniques.
+=======
+## Related Labs
+- [Lab 01: Python Development with VS Code](docs/lab01-python-test.md)
+- [Lab 02: Building Java Applications Using Gradle](docs/gradle-lan.md)
+- [Lab 03: Refactoring Java code using VS Code](docs/refactoring-lab.md)
+>>>>>>> upstream/main
