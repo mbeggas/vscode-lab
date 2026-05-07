@@ -3,8 +3,8 @@ package org.example;
 public class Main {
     public static void main(String[] args) {
         Calculator calc = new Calculator();
-        double result = calc.calc(3, 2);
-        calc.prtRes(result);
+        double result = calc.calculateSumProductRatio(3, 2);
+        calc.printResult(result);
 
         System.out.println("---");
 

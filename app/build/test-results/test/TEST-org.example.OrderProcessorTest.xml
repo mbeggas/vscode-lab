@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="org.example.OrderProcessorTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-05-07T19:00:18.450Z" hostname="HEYAM" time="0.02">
+<testsuite name="org.example.OrderProcessorTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-05-07T19:29:03.615Z" hostname="HEYAM" time="0.022">
   <properties/>
-  <testcase name="testPrintOrderSummaryMember()" classname="org.example.OrderProcessorTest" time="0.017"/>
-  <testcase name="testPrintOrderSummaryNonMember()" classname="org.example.OrderProcessorTest" time="0.001"/>
+  <testcase name="testPrintOrderSummaryMember()" classname="org.example.OrderProcessorTest" time="0.018"/>
+  <testcase name="testPrintOrderSummaryNonMember()" classname="org.example.OrderProcessorTest" time="0.002"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>
