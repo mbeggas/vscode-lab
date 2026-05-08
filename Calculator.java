@@ -4,6 +4,7 @@ public class Calculator {
         double product = num1 * num2;
         return sum / product;
     }
+
     public void printResult(double result) {
         System.out.println("Result: " + result);
     }
