@@ -1,0 +1,14 @@
+# Ignore Gradle project-specific cache directory
+.gradle
+
+# Ignore Gradle build output directory
+build
+
+# Ignore app build folder
+app/build/
+
+# Ignore compiled class files
+*.class
+
+# Ignore Kotlin plugin data
+.kotlin
